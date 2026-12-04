@@ -31,9 +31,9 @@
     "dock": "right",
     "default_model": {
       "provider": "zed.dev",
-      "model": "gpt-6.1-sol",
+      "model": "gpt-6-luna",
       "enable_thinking": true,
-      "effort": "high"
+      "effort": "medium"
     },
     "favorite_models": [],
     "model_parameters": []

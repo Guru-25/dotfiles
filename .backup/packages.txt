@@ -5,11 +5,11 @@ NetworkManager
 NetworkManager-adsl
 NetworkManager-bluetooth
 NetworkManager-config-connectivity-fedora
+NetworkManager-libreswan-gnome
 NetworkManager-openconnect-gnome
 NetworkManager-openvpn-gnome
 NetworkManager-ppp
 NetworkManager-ssh-gnome
-NetworkManager-vpnc-gnome
 NetworkManager-wifi
 NetworkManager-wwan
 PackageKit-command-not-found
@@ -52,6 +52,7 @@ cabextract
 chrony
 cifs-utils
 cirrus-audio-firmware
+clean-rpm-gpg-pubkey
 cmake-filesystem
 colord
 compsize
@@ -180,9 +181,8 @@ gstreamer1-plugins-ugly
 gstreamer1-plugins-ugly-free
 gutenprint
 gutenprint-cups
+gvfs
 gvfs-afc
-gvfs-afp
-gvfs-archive
 gvfs-fuse
 gvfs-goa
 gvfs-gphoto2
@@ -227,6 +227,7 @@ kernel-modules
 kernel-modules-core
 kernel-modules-extra
 kexec-tools
+kmscon
 less
 libavcodec-freeworld
 libde265
