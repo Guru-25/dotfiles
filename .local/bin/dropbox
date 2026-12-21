@@ -6,11 +6,8 @@ export MASTER_PASSWORD="$MASTER_PASSWORD"
 # Trap Ctrl+C to prevent early exit
 trap '' SIGINT
 
-echo "[INFO] Activating Maestral virtual environment..."
-source ~/.local/share/maestral-venv/bin/activate
-
-echo "[INFO] Launching Maestral GUI in background..."
-setsid maestral gui >/dev/null 2>&1 &
+echo "[INFO] Launching Alto ..."
+setsid alto >/dev/null 2>&1 &
 
 echo "[INFO] Starting Cryptomator unlock..."
 cryptomator_output=$(mktemp)

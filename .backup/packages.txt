@@ -22,6 +22,7 @@ adobe-source-code-pro-fonts
 alsa-sof-firmware
 alsa-ucm
 alsa-utils
+alto
 amd-gpu-firmware
 amd-ucode-firmware
 anaconda-install-env-deps

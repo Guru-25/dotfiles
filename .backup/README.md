@@ -12,16 +12,6 @@ sudo dnf config-manager addrepo --from-repofile=https://brave-browser-rpm-releas
 sudo dnf install brave-browser
 ```
 
-# python
-
-### [maestral](https://github.com/SamSchott/maestral#python-package-using-pypi)
-```
-python -m venv ~/.local/share/maestral-venv
-
-source ~/.local/share/maestral-venv/bin/activate
-python -m pip install --upgrade 'maestral[gui]'
-```
-
 # custom
 
 ### [ohmyzsh](https://github.com/ohmyzsh/ohmyzsh#basic-installation) *
@@ -144,8 +134,15 @@ starship preset nerd-font-symbols -o ~/.config/starship.toml --force
 ```
 sudo dnf remove ente
 cd ~/Downloads/
-sudo rpm -i ente-x-x86_64.rpm
+sudo rpm -ivh --nosignature ente-x-x86_64.rpm
 rm ente-x-x86_64.rpm
+```
+
+### [Alto](https://github.com/hwittenborn/alto/releases/latest)
+```
+cd ~/Downloads/
+sudo rpm -ivh --nosignature alto-x-x86_64.rpm
+rm alto-x-x86_64.rpm
 ```
 
 ### [cryptomator-cli](https://github.com/cryptomator/cli/releases/latest)
